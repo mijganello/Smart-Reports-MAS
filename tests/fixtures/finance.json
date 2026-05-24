@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "company": "ООО «ТехСтрой Решения»",
+    "report_date": "2026-02-10",
+    "period": "2025 год (янв — дек 2025)",
+    "currency": "RUB",
+    "prepared_by": "Финансовый директор / CFO",
+    "export_source": "1С:ERP 2.5 / SAP BW",
+    "consolidated": true
+  },
+  "pl_summary": {
+    "revenue":              2748600000.0,
+    "revenue_plan":         2640000000.0,
+    "revenue_plan_pct":     1.041,
+    "cogs":                 1703532000.0,
+    "gross_profit":         1045068000.0,
+    "gross_margin_pct":     0.380,
+    "opex":                  548400000.0,
+    "ebitda":                496668000.0,
+    "ebitda_margin_pct":     0.181,
+    "depreciation":           84200000.0,
+    "ebit":                  412468000.0,
+    "interest_expense":       28400000.0,
+    "ebt":                   384068000.0,
+    "income_tax":             76813600.0,
+    "net_profit":            307254400.0,
+    "net_margin_pct":         0.112,
+    "yoy_revenue_growth_pct": 0.187
+  },
+  "revenue_by_month": [
+    {"month": "2025-01", "plan": 180000000.0, "actual": 172480200.0, "cogs": 106977724.0, "gross_profit": 65502476.0,  "variance_pct": -0.042},
+    {"month": "2025-02", "plan": 185000000.0, "actual": 178920400.0, "cogs": 110930648.0, "gross_profit": 67989752.0,  "variance_pct": -0.033},
+    {"month": "2025-03", "plan": 200000000.0, "actual": 215480600.0, "cogs": 133597972.0, "gross_profit": 81882628.0,  "variance_pct":  0.077},
+    {"month": "2025-04", "plan": 205000000.0, "actual": 210840200.0, "cogs": 130720924.0, "gross_profit": 80119276.0,  "variance_pct":  0.028},
+    {"month": "2025-05", "plan": 210000000.0, "actual": 218420100.0, "cogs": 135420462.0, "gross_profit": 82999638.0,  "variance_pct":  0.040},
+    {"month": "2025-06", "plan": 215000000.0, "actual": 228480300.0, "cogs": 141657786.0, "gross_profit": 86822514.0,  "variance_pct":  0.063},
+    {"month": "2025-07", "plan": 200000000.0, "actual": 204180400.0, "cogs": 126591848.0, "gross_profit": 77588552.0,  "variance_pct":  0.021},
+    {"month": "2025-08", "plan": 205000000.0, "actual": 210420300.0, "cogs": 130460586.0, "gross_profit": 79959714.0,  "variance_pct":  0.025},
+    {"month": "2025-09", "plan": 220000000.0, "actual": 232480500.0, "cogs": 144137910.0, "gross_profit": 88342590.0,  "variance_pct":  0.057},
+    {"month": "2025-10", "plan": 240000000.0, "actual": 258420200.0, "cogs": 160220524.0, "gross_profit": 98199676.0,  "variance_pct":  0.076},
+    {"month": "2025-11", "plan": 250000000.0, "actual": 268480400.0, "cogs": 166457848.0, "gross_profit": 102022552.0, "variance_pct":  0.074},
+    {"month": "2025-12", "plan": 330000000.0, "actual": 348996200.0, "cogs": 216377764.0, "gross_profit": 132618436.0, "variance_pct":  0.061}
+  ],
+  "revenue_by_segment": [
+    {"segment": "Потребительская электроника",  "revenue": 1484244000.0, "share_pct": 0.540, "yoy_growth_pct": 0.212},
+    {"segment": "B2B поставки",                "revenue":  604692000.0, "share_pct": 0.220, "yoy_growth_pct": 0.148},
+    {"segment": "Маркетплейс-комиссии",         "revenue":  329832000.0, "share_pct": 0.120, "yoy_growth_pct": 0.310},
+    {"segment": "Сервис и гарантийный ремонт",  "revenue":  219888000.0, "share_pct": 0.080, "yoy_growth_pct": 0.094},
+    {"segment": "Подписки и SaaS",              "revenue":  109944000.0, "share_pct": 0.040, "yoy_growth_pct": 0.425}
+  ],
+  "cost_centers": [
+    {"id": "CFO-01", "name": "Центральный офис",              "budget": 124000000.0, "actual": 131480200.0, "variance_pct":  0.060, "budget_utilization_pct": 1.060},
+    {"id": "CFO-02", "name": "Розничная сеть (магазины)",     "budget": 184000000.0, "actual": 196840500.0, "variance_pct":  0.070, "budget_utilization_pct": 1.070},
+    {"id": "CFO-03", "name": "Логистика и склад",             "budget": 142000000.0, "actual": 138400200.0, "variance_pct": -0.025, "budget_utilization_pct": 0.975},
+    {"id": "CFO-04", "name": "Маркетинг и продвижение",       "budget":  84000000.0, "actual":  98420400.0, "variance_pct":  0.172, "budget_utilization_pct": 1.172},
+    {"id": "CFO-05", "name": "IT и цифровые сервисы",         "budget":  68000000.0, "actual":  64180300.0, "variance_pct": -0.056, "budget_utilization_pct": 0.944},
+    {"id": "CFO-06", "name": "HR и обучение персонала",        "budget":  48000000.0, "actual":  49840100.0, "variance_pct":  0.038, "budget_utilization_pct": 1.038},
+    {"id": "CFO-07", "name": "Юридический и финансовый отдел","budget":  32000000.0, "actual":  31240200.0, "variance_pct": -0.024, "budget_utilization_pct": 0.976},
+    {"id": "CFO-08", "name": "Закупки и ВЭД",                 "budget":  62000000.0, "actual":  72840600.0, "variance_pct":  0.175, "budget_utilization_pct": 1.175},
+    {"id": "CFO-09", "name": "Колл-центр и поддержка",        "budget":  38000000.0, "actual":  36420300.0, "variance_pct": -0.042, "budget_utilization_pct": 0.958},
+    {"id": "CFO-10", "name": "Разработка новых продуктов",    "budget":  54000000.0, "actual":  53840100.0, "variance_pct": -0.003, "budget_utilization_pct": 0.997}
+  ],
+  "opex_breakdown": [
+    {"category": "Оплата труда и ЕСН",                "amount": 230200000.0, "pct_of_opex": 0.420, "yoy_change_pct":  0.148},
+    {"category": "Аренда помещений и коммунальные",   "amount":  82520000.0, "pct_of_opex": 0.151, "yoy_change_pct":  0.052},
+    {"category": "Маркетинг и реклама",               "amount":  98420400.0, "pct_of_opex": 0.180, "yoy_change_pct":  0.232},
+    {"category": "IT-инфраструктура и ПО",            "amount":  43840600.0, "pct_of_opex": 0.080, "yoy_change_pct": -0.018},
+    {"category": "Логистика и транспорт",             "amount":  49280000.0, "pct_of_opex": 0.090, "yoy_change_pct":  0.087},
+    {"category": "Обучение и развитие персонала",     "amount":  16480200.0, "pct_of_opex": 0.030, "yoy_change_pct":  0.140},
+    {"category": "Профессиональные услуги (аудит, юр.)","amount": 16480200.0,"pct_of_opex": 0.030, "yoy_change_pct":  0.021},
+    {"category": "Прочие операционные расходы",       "amount":  11178600.0, "pct_of_opex": 0.020, "yoy_change_pct":  0.064}
+  ],
+  "capex_projects": [
+    {"id": "CAP-01", "name": "Реконструкция склада в Новосибирске",    "approved_budget": 84000000.0,  "spent_ytd": 78420200.0,  "completion_pct": 0.94, "expected_roi": 0.28, "planned_completion": "2025-12"},
+    {"id": "CAP-02", "name": "Система WMS (автоматизация склада)",     "approved_budget": 48000000.0,  "spent_ytd": 42180400.0,  "completion_pct": 0.88, "expected_roi": 0.42, "planned_completion": "2026-03"},
+    {"id": "CAP-03", "name": "Открытие 4 розничных магазинов",         "approved_budget": 124000000.0, "spent_ytd": 118940600.0, "completion_pct": 0.96, "expected_roi": 0.19, "planned_completion": "2025-11"},
+    {"id": "CAP-04", "name": "Модернизация IT-инфраструктуры",         "approved_budget": 38000000.0,  "spent_ytd": 35640300.0,  "completion_pct": 0.94, "expected_roi": 0.35, "planned_completion": "2026-01"},
+    {"id": "CAP-05", "name": "Мобильное приложение v2.0",              "approved_budget": 28000000.0,  "spent_ytd": 31840200.0,  "completion_pct": 0.82, "expected_roi": 0.61, "planned_completion": "2026-04"},
+    {"id": "CAP-06", "name": "Система персонализации и рекомендаций",  "approved_budget": 42000000.0,  "spent_ytd": 24180100.0,  "completion_pct": 0.58, "expected_roi": 0.74, "planned_completion": "2026-06"},
+    {"id": "CAP-07", "name": "Внедрение ERP-модуля «Производство»",    "approved_budget": 64000000.0,  "spent_ytd": 12840400.0,  "completion_pct": 0.20, "expected_roi": 0.22, "planned_completion": "2026-09"}
+  ],
+  "cash_flow": {
+    "quarterly": [
+      {"quarter": "Q1-2025", "operating": 78420500.0,  "investing": -54200300.0, "financing": -18400200.0, "net": 5820000.0},
+      {"quarter": "Q2-2025", "operating": 112840200.0, "investing": -62480400.0, "financing": -22800300.0, "net": 27559500.0},
+      {"quarter": "Q3-2025", "operating": 98420300.0,  "investing": -38240100.0, "financing": -24200400.0, "net": 35979800.0},
+      {"quarter": "Q4-2025", "operating": 148980400.0, "investing": -84200600.0, "financing": -28400200.0, "net": 36379600.0}
+    ],
+    "annual_operating":  438661400.0,
+    "annual_investing":  -239121400.0,
+    "annual_financing":  -93801100.0,
+    "annual_net":        105738900.0,
+    "cash_opening":      124800000.0,
+    "cash_closing":      230538900.0
+  },
+  "key_ratios": {
+    "current_ratio":       1.84,
+    "quick_ratio":         1.12,
+    "debt_to_equity":      0.48,
+    "return_on_equity":    0.214,
+    "return_on_assets":    0.142,
+    "asset_turnover":      1.268,
+    "inventory_days":      28.4,
+    "receivables_days":    18.7,
+    "payables_days":       34.2
+  },
+  "anomaly_flags": {
+    "CFO-04": {"reason": "Превышение бюджета маркетинга на 17.2% — наибольшее отклонение по ЦФО", "value": 1.172, "threshold": 1.10, "severity": "high"},
+    "CFO-08": {"reason": "Превышение бюджета закупок/ВЭД на 17.5% — влияние курсовых разниц", "value": 1.175, "threshold": 1.10, "severity": "high"},
+    "CFO-02": {"reason": "Превышение бюджета розничной сети на 7% при запуске 4 новых магазинов", "value": 1.070, "threshold": 1.05, "severity": "medium"},
+    "CAP-05": {"reason": "Мобильное приложение: перерасход бюджета (CAP-05 на 13.7% выше утверждённого)", "value": 1.137, "threshold": 1.05, "severity": "medium"}
+  }
+}

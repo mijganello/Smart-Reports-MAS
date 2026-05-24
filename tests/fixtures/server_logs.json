@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "environment": "production",
+    "cluster": "k8s-prod-msk-01",
+    "period_start": "2026-04-01T00:00:00Z",
+    "period_end": "2026-04-30T23:59:59Z",
+    "export_source": "Prometheus + Grafana 10.2 / AlertManager",
+    "sla_target_pct": 99.90
+  },
+  "overview": {
+    "total_requests": 74820400,
+    "total_errors": 1496408,
+    "error_rate": 0.0200,
+    "avg_response_ms": 148.7,
+    "p50_response_ms": 94.0,
+    "p90_response_ms": 310.0,
+    "p95_response_ms": 820.0,
+    "p99_response_ms": 2940.0,
+    "uptime_pct": 99.71,
+    "sla_met": false,
+    "total_downtime_minutes": 125
+  },
+  "hosts": [
+    {"host": "web-01", "role": "frontend", "avg_cpu_pct": 41.2, "avg_mem_pct": 62.4, "requests": 18705100, "error_rate": 0.0148, "avg_response_ms": 132.0, "restarts": 0},
+    {"host": "web-02", "role": "frontend", "avg_cpu_pct": 43.8, "avg_mem_pct": 64.1, "requests": 18520300, "error_rate": 0.0159, "avg_response_ms": 138.5, "restarts": 1},
+    {"host": "web-03", "role": "frontend", "avg_cpu_pct": 38.5, "avg_mem_pct": 59.7, "requests": 16940200, "error_rate": 0.0201, "avg_response_ms": 141.2, "restarts": 0},
+    {"host": "api-01", "role": "backend",  "avg_cpu_pct": 72.4, "avg_mem_pct": 81.3, "requests": 12400600, "error_rate": 0.0312, "avg_response_ms": 195.8, "restarts": 3},
+    {"host": "api-02", "role": "backend",  "avg_cpu_pct": 68.9, "avg_mem_pct": 78.6, "requests": 6140800,  "error_rate": 0.0288, "avg_response_ms": 188.4, "restarts": 2},
+    {"host": "db-primary",  "role": "database", "avg_cpu_pct": 85.7, "avg_mem_pct": 91.2, "requests": 980200, "error_rate": 0.0042, "avg_response_ms": 8.4, "restarts": 0},
+    {"host": "db-replica",  "role": "database", "avg_cpu_pct": 34.2, "avg_mem_pct": 72.1, "requests": 840100, "error_rate": 0.0008, "avg_response_ms": 6.1, "restarts": 0},
+    {"host": "cache-01",    "role": "cache",    "avg_cpu_pct": 18.4, "avg_mem_pct": 88.5, "requests": 293100, "error_rate": 0.0003, "avg_response_ms": 1.2,  "restarts": 0}
+  ],
+  "daily_stats": [
+    {"date": "2026-04-01", "requests": 2240800, "errors": 44816,  "avg_ms": 139.4, "p99_ms": 2710.0, "error_rate": 0.0200},
+    {"date": "2026-04-02", "requests": 2318400, "errors": 46368,  "avg_ms": 141.2, "p99_ms": 2840.0, "error_rate": 0.0200},
+    {"date": "2026-04-03", "requests": 2390100, "errors": 47802,  "avg_ms": 144.8, "p99_ms": 2910.0, "error_rate": 0.0200},
+    {"date": "2026-04-04", "requests": 2460700, "errors": 49214,  "avg_ms": 143.1, "p99_ms": 2880.0, "error_rate": 0.0200},
+    {"date": "2026-04-05", "requests": 1820400, "errors": 36408,  "avg_ms": 128.5, "p99_ms": 2400.0, "error_rate": 0.0200},
+    {"date": "2026-04-06", "requests": 1740200, "errors": 34804,  "avg_ms": 125.3, "p99_ms": 2280.0, "error_rate": 0.0200},
+    {"date": "2026-04-07", "requests": 2502100, "errors": 50042,  "avg_ms": 147.9, "p99_ms": 2990.0, "error_rate": 0.0200},
+    {"date": "2026-04-08", "requests": 2594800, "errors": 51896,  "avg_ms": 149.8, "p99_ms": 3050.0, "error_rate": 0.0200},
+    {"date": "2026-04-09", "requests": 2681200, "errors": 53624,  "avg_ms": 152.1, "p99_ms": 3120.0, "error_rate": 0.0200},
+    {"date": "2026-04-10", "requests": 2720400, "errors": 54408,  "avg_ms": 153.7, "p99_ms": 3190.0, "error_rate": 0.0200},
+    {"date": "2026-04-11", "requests": 2698900, "errors": 53978,  "avg_ms": 150.4, "p99_ms": 3100.0, "error_rate": 0.0200},
+    {"date": "2026-04-12", "requests": 1910400, "errors": 38208,  "avg_ms": 130.2, "p99_ms": 2500.0, "error_rate": 0.0200},
+    {"date": "2026-04-13", "requests": 1840100, "errors": 36802,  "avg_ms": 127.8, "p99_ms": 2420.0, "error_rate": 0.0200},
+    {"date": "2026-04-14", "requests": 2740600, "errors": 117637, "avg_ms": 198.4, "p99_ms": 5840.0, "error_rate": 0.0429},
+    {"date": "2026-04-15", "requests": 2812100, "errors": 106860, "avg_ms": 241.8, "p99_ms": 7120.0, "error_rate": 0.0380},
+    {"date": "2026-04-16", "requests": 2789400, "errors": 55788,  "avg_ms": 157.2, "p99_ms": 3280.0, "error_rate": 0.0200},
+    {"date": "2026-04-17", "requests": 2810200, "errors": 56204,  "avg_ms": 158.9, "p99_ms": 3310.0, "error_rate": 0.0200},
+    {"date": "2026-04-18", "requests": 2831100, "errors": 56622,  "avg_ms": 159.4, "p99_ms": 3340.0, "error_rate": 0.0200},
+    {"date": "2026-04-19", "requests": 1942400, "errors": 38848,  "avg_ms": 132.1, "p99_ms": 2560.0, "error_rate": 0.0200},
+    {"date": "2026-04-20", "requests": 1880100, "errors": 37602,  "avg_ms": 129.4, "p99_ms": 2490.0, "error_rate": 0.0200},
+    {"date": "2026-04-21", "requests": 2852200, "errors": 57044,  "avg_ms": 160.8, "p99_ms": 3390.0, "error_rate": 0.0200},
+    {"date": "2026-04-22", "requests": 2871100, "errors": 57422,  "avg_ms": 161.3, "p99_ms": 3410.0, "error_rate": 0.0200},
+    {"date": "2026-04-23", "requests": 2890400, "errors": 57808,  "avg_ms": 162.0, "p99_ms": 3450.0, "error_rate": 0.0200},
+    {"date": "2026-04-24", "requests": 2910200, "errors": 58204,  "avg_ms": 163.5, "p99_ms": 3480.0, "error_rate": 0.0200},
+    {"date": "2026-04-25", "requests": 2932100, "errors": 58642,  "avg_ms": 164.1, "p99_ms": 3510.0, "error_rate": 0.0200},
+    {"date": "2026-04-26", "requests": 2010400, "errors": 40208,  "avg_ms": 134.8, "p99_ms": 2610.0, "error_rate": 0.0200},
+    {"date": "2026-04-27", "requests": 1920100, "errors": 38402,  "avg_ms": 131.2, "p99_ms": 2530.0, "error_rate": 0.0200},
+    {"date": "2026-04-28", "requests": 2952400, "errors": 59048,  "avg_ms": 165.4, "p99_ms": 3550.0, "error_rate": 0.0200},
+    {"date": "2026-04-29", "requests": 2974200, "errors": 59484,  "avg_ms": 166.8, "p99_ms": 3590.0, "error_rate": 0.0200},
+    {"date": "2026-04-30", "requests": 2996100, "errors": 59922,  "avg_ms": 167.5, "p99_ms": 3610.0, "error_rate": 0.0200}
+  ],
+  "endpoints": [
+    {"path": "/api/v2/checkout",       "calls": 8420100, "error_rate": 0.0412, "avg_ms": 3840.0, "p99_ms": 12400.0, "cache_hit_pct": 0.00},
+    {"path": "/api/v2/product/search", "calls": 18940200,"error_rate": 0.0088, "avg_ms": 285.0,  "p99_ms": 1840.0,  "cache_hit_pct": 0.62},
+    {"path": "/api/v2/product/detail", "calls": 14820400,"error_rate": 0.0041, "avg_ms": 142.0,  "p99_ms": 820.0,   "cache_hit_pct": 0.84},
+    {"path": "/api/v2/cart",           "calls": 9240800, "error_rate": 0.0234, "avg_ms": 198.0,  "p99_ms": 1200.0,  "cache_hit_pct": 0.10},
+    {"path": "/api/v2/auth/login",     "calls": 6840100, "error_rate": 0.0180, "avg_ms": 210.0,  "p99_ms": 1100.0,  "cache_hit_pct": 0.00},
+    {"path": "/api/v2/auth/refresh",   "calls": 5920400, "error_rate": 0.0021, "avg_ms": 48.0,   "p99_ms": 240.0,   "cache_hit_pct": 0.00},
+    {"path": "/api/v2/user/profile",   "calls": 4180200, "error_rate": 0.0065, "avg_ms": 118.0,  "p99_ms": 640.0,   "cache_hit_pct": 0.45},
+    {"path": "/api/v2/recommendations","calls": 3840100, "error_rate": 0.0195, "avg_ms": 580.0,  "p99_ms": 2840.0,  "cache_hit_pct": 0.38},
+    {"path": "/api/v2/payment/init",   "calls": 2140200, "error_rate": 0.0380, "avg_ms": 1840.0, "p99_ms": 8200.0,  "cache_hit_pct": 0.00},
+    {"path": "/api/v2/payment/status", "calls": 2140100, "error_rate": 0.0092, "avg_ms": 320.0,  "p99_ms": 1840.0,  "cache_hit_pct": 0.00},
+    {"path": "/api/v2/orders/list",    "calls": 1940400, "error_rate": 0.0048, "avg_ms": 284.0,  "p99_ms": 1480.0,  "cache_hit_pct": 0.22},
+    {"path": "/api/v2/orders/detail",  "calls": 1820100, "error_rate": 0.0039, "avg_ms": 195.0,  "p99_ms": 980.0,   "cache_hit_pct": 0.35},
+    {"path": "/api/v2/reviews",        "calls": 1240800, "error_rate": 0.0058, "avg_ms": 164.0,  "p99_ms": 840.0,   "cache_hit_pct": 0.55},
+    {"path": "/api/v2/wishlist",       "calls": 980400,  "error_rate": 0.0029, "avg_ms": 98.0,   "p99_ms": 480.0,   "cache_hit_pct": 0.68},
+    {"path": "/api/v2/promo/apply",    "calls": 840200,  "error_rate": 0.0148, "avg_ms": 420.0,  "p99_ms": 2100.0,  "cache_hit_pct": 0.00}
+  ],
+  "error_breakdown": {
+    "5xx_count": 414920,
+    "4xx_count": 1081488,
+    "5xx_share": 0.277,
+    "4xx_share": 0.723,
+    "top_error_codes": [
+      {"code": 404, "count": 748000, "description": "Ресурс не найден"},
+      {"code": 429, "count": 218200, "description": "Превышен лимит запросов"},
+      {"code": 502, "count": 248600, "description": "Ошибка шлюза — upstream timeout"},
+      {"code": 503, "count": 114200, "description": "Сервис временно недоступен"},
+      {"code": 500, "count": 52120,  "description": "Внутренняя ошибка сервера"},
+      {"code": 401, "count": 115288, "description": "Ошибка аутентификации"}
+    ]
+  },
+  "incidents": [
+    {"id": "INC-2026-041",  "date": "2026-04-14", "host": "db-primary",  "type": "Деградация производительности БД",     "duration_min": 87,  "affected_users": 24800, "severity": "critical",  "resolved": true},
+    {"id": "INC-2026-042",  "date": "2026-04-14", "host": "api-01",      "type": "Каскадный сбой из-за БД",              "duration_min": 94,  "affected_users": 31200, "severity": "critical",  "resolved": true},
+    {"id": "INC-2026-043",  "date": "2026-04-15", "host": "api-02",      "type": "Повышенная задержка API",               "duration_min": 38,  "affected_users": 8400,  "severity": "high",      "resolved": true},
+    {"id": "INC-2026-044",  "date": "2026-04-21", "host": "cache-01",    "type": "Переполнение кеша Redis",               "duration_min": 22,  "affected_users": 4200,  "severity": "medium",    "resolved": true},
+    {"id": "INC-2026-045",  "date": "2026-04-25", "host": "web-02",      "type": "Сбой процесса Nginx",                   "duration_min": 8,   "affected_users": 1800,  "severity": "low",       "resolved": true},
+    {"id": "INC-2026-046",  "date": "2026-04-29", "host": "api-01",      "type": "Утечка памяти (ручной рестарт)",         "duration_min": 12,  "affected_users": 3100,  "severity": "medium",    "resolved": true}
+  ],
+  "anomaly_flags": {
+    "INC-2026-041": {"reason": "Критический инцидент: деградация БД, 87 мин простоя, затронуто 24 800 пользователей", "value": 87, "threshold": 30, "severity": "critical"},
+    "INC-2026-042": {"reason": "Каскадный сбой API — самый длительный инцидент месяца (94 мин)", "value": 94, "threshold": 30, "severity": "critical"},
+    "api-01":       {"reason": "Частые перезапуски (3 раза за месяц) и высокая нагрузка CPU (72.4%)", "value": 72.4, "threshold": 70.0, "severity": "high"},
+    "db-primary":   {"reason": "Средняя загрузка CPU 85.7% при пороге 80%", "value": 85.7, "threshold": 80.0, "severity": "high"}
+  }
+}

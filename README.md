@@ -53,33 +53,67 @@
 git clone <url>
 cd multiagent-ai-bi
 
-# 2. Создать окружение и установить зависимости
-make setup
+# 2. Создать виртуальное окружение и установить зависимости
+python -m venv .venv
+source .venv/bin/activate       # Linux / macOS
+# .venv\Scripts\activate.bat    # Windows
+pip install -r requirements.txt
 
-# 3. Скачать языковую модель (~4.7 GB)
+# 3. Установить Ollama (https://ollama.com)
+#    Linux: curl -fsSL https://ollama.com/install.sh | sh
+#    macOS: brew install ollama
+
+# 4. Скачать языковую модель (~4.7 GB)
 ollama pull llama3:8b
 ```
 
 ## Запуск
 
 ```bash
-# Убедиться, что Ollama запущен (обычно стартует автоматически)
-ollama serve
-
-# Запустить веб-интерфейс
-make run
-# или напрямую:
+# 0. Активировать окружение (если ещё не активировано)
 source .venv/bin/activate
+
+# 1. Убедиться, что сервер Ollama запущен (обычно стартует автоматически)
+ollama serve &       # только если не запущен
+
+# 2. Запустить веб-интерфейс
 streamlit run app.py
+# или через Makefile:
+make run
 ```
 
 Открыть в браузере: [http://localhost:8501](http://localhost:8501)
 
 ## Использование
 
-1. Загрузить JSON-файл с бизнес-данными через интерфейс
-2. Нажать **«Сформировать отчёт»**
-3. Система автоматически построит блоки, верифицирует каждое число и отобразит отчёт
+1. На главной странице нажать **«Загрузить файл данных»** и выбрать JSON-файл
+   с бизнес-данными (примеры — в `tests/fixtures/`)
+2. В поле «Запрос» ввести аналитический вопрос, например:
+   - `Покажи проблемы и аномалии`
+   - `Дай общую сводку по всем показателям`
+   - `Покажи тренды за период`
+3. Нажать **«Сформировать отчёт»**
+4. Система автоматически построит блоки, верифицирует каждое число
+   и отобразит интерактивный отчёт с графиками Plotly
+
+## Запуск тестов
+
+```bash
+source .venv/bin/activate
+
+# Все тесты
+pytest tests/ -q
+
+# Конкретный модуль
+pytest tests/test_architect.py -v
+
+# С отчётом о покрытии (если установлен pytest-cov)
+pytest tests/ --cov=. --cov-report=term-missing
+```
+
+Тест-сьют включает **282 теста**, покрывающих все агенты, схемы, загрузчик данных,
+пайплайн и модуль бенчмарка. Все тесты работают без запущенного Ollama (Ollama
+мокируется через `unittest.mock`).
 
 ## Структура проекта
 
@@ -90,7 +124,20 @@ multiagent-ai-bi/
 │   ├── generator.py       # Агент-Генератор (заполнение блоков)
 │   └── verifier.py        # Агент-Верификатор (проверка фактов)
 ├── tests/
-│   └── sample_data.json   # Тестовые данные
+│   ├── fixtures/
+│   │   ├── sales.json         # Данные продаж (22 SKU, 6 регионов)
+│   │   ├── server_logs.json   # Серверные логи (8 хостов, 6 инцидентов)
+│   │   ├── hr_metrics.json    # HR-данные (1243 сотрудника, 15 отделов)
+│   │   └── finance.json       # Финансовые данные P&L
+│   ├── test_architect.py
+│   ├── test_generator.py
+│   ├── test_verifier.py
+│   ├── test_pipeline.py
+│   ├── test_data_loader.py
+│   ├── test_schemas.py
+│   ├── test_static_blocks.py
+│   ├── test_benchmark.py
+│   └── test_phase10.py
 ├── schemas.py             # Pydantic-контракты всех блоков
 ├── data_loader.py         # Загрузка и разбор входных данных
 ├── pipeline.py            # Оркестратор (собирает агентов в конвейер)
@@ -100,14 +147,30 @@ multiagent-ai-bi/
 └── Makefile
 ```
 
-## Сравнительное тестирование
+## Сравнительное тестирование (бенчмарк)
 
 Для запуска бенчмарка (Глава 3 диссертации):
 
 ```bash
 source .venv/bin/activate
-python benchmark.py
-# Результаты сохраняются в benchmark_results.json
+
+# Запуск с одним из тестовых файлов
+python benchmark.py tests/fixtures/sales.json "Покажи проблемы" --runs 5
+
+# Результаты дозаписываются в benchmark_results.json
+# (каждый запуск добавляет новую запись в массив)
+```
+
+Доступные опции:
+
+```
+positional arguments:
+  data_file             Путь к JSON-файлу с данными
+  prompt                Аналитический запрос пользователя
+
+optional arguments:
+  --runs N              Количество прогонов каждого метода (по умолчанию 5)
+  --output PATH         Файл для сохранения результатов (по умолчанию benchmark_results.json)
 ```
 
 Метрики сравнения:

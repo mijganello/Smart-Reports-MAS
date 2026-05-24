@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "company": "ООО «ТехСтрой Решения»",
+    "report_date": "2026-05-01",
+    "period": "2025-11-01 / 2026-04-30",
+    "currency": "RUB",
+    "prepared_by": "Отдел продаж — аналитика",
+    "export_source": "Salesforce CRM + 1С:Управление торговлей 11.5"
+  },
+  "summary": {
+    "total_revenue": 312480550.0,
+    "total_orders": 18742,
+    "avg_order_value": 16672.5,
+    "new_customers": 3841,
+    "repeat_customers": 9210,
+    "return_rate": 0.028,
+    "gross_margin_pct": 0.382,
+    "revenue_plan_pct": 1.043
+  },
+  "monthly_revenue": [
+    {"month": "2025-11", "revenue": 44180200.0, "orders": 2810, "new_customers": 551, "avg_check": 15722.5, "plan": 43000000.0, "plan_pct": 1.027},
+    {"month": "2025-12", "revenue": 67920400.0, "orders": 3960, "new_customers": 820, "avg_check": 17151.6, "plan": 65000000.0, "plan_pct": 1.045},
+    {"month": "2026-01", "revenue": 38540100.0, "orders": 2480, "new_customers": 490, "avg_check": 15540.4, "plan": 41000000.0, "plan_pct": 0.940},
+    {"month": "2026-02", "revenue": 42310800.0, "orders": 2760, "new_customers": 560, "avg_check": 15329.3, "plan": 43000000.0, "plan_pct": 0.984},
+    {"month": "2026-03", "revenue": 55620050.0, "orders": 3240, "new_customers": 740, "avg_check": 17166.7, "plan": 54000000.0, "plan_pct": 1.030},
+    {"month": "2026-04", "revenue": 63909000.0, "orders": 3492, "new_customers": 680, "avg_check": 18301.8, "plan": 61000000.0, "plan_pct": 1.048}
+  ],
+  "products": [
+    {"sku": "SKU-001", "name": "Ноутбук Pro 15 (Core i7)",      "category": "Ноутбуки",          "units_sold": 1240, "revenue": 55800000.0, "avg_price": 45000.0, "margin_pct": 0.21, "avg_rating": 4.7, "returns": 18},
+    {"sku": "SKU-002", "name": "Ноутбук Air 13 (M-серия)",       "category": "Ноутбуки",          "units_sold": 980,  "revenue": 44100000.0, "avg_price": 45000.0, "margin_pct": 0.19, "avg_rating": 4.8, "returns": 9},
+    {"sku": "SKU-003", "name": "Ноутбук Business 14",            "category": "Ноутбуки",          "units_sold": 530,  "revenue": 21200000.0, "avg_price": 40000.0, "margin_pct": 0.17, "avg_rating": 4.2, "returns": 22},
+    {"sku": "SKU-004", "name": "Смарт-часы Ultra 2",             "category": "Носимые устройства","units_sold": 2100, "revenue": 18900000.0, "avg_price": 9000.0,  "margin_pct": 0.45, "avg_rating": 4.5, "returns": 35},
+    {"sku": "SKU-005", "name": "Смарт-часы Lite",                "category": "Носимые устройства","units_sold": 3400, "revenue": 17000000.0, "avg_price": 5000.0,  "margin_pct": 0.48, "avg_rating": 4.3, "returns": 68},
+    {"sku": "SKU-006", "name": "Фитнес-браслет Active",          "category": "Носимые устройства","units_sold": 4200, "revenue": 12600000.0, "avg_price": 3000.0,  "margin_pct": 0.52, "avg_rating": 4.1, "returns": 140},
+    {"sku": "SKU-007", "name": "Беспроводные наушники Pro",      "category": "Аудио",             "units_sold": 5800, "revenue": 29000000.0, "avg_price": 5000.0,  "margin_pct": 0.43, "avg_rating": 4.6, "returns": 87},
+    {"sku": "SKU-008", "name": "Беспроводные наушники Lite",     "category": "Аудио",             "units_sold": 7200, "revenue": 21600000.0, "avg_price": 3000.0,  "margin_pct": 0.46, "avg_rating": 4.4, "returns": 180},
+    {"sku": "SKU-009", "name": "Портативная колонка Bass",        "category": "Аудио",             "units_sold": 2800, "revenue": 11200000.0, "avg_price": 4000.0,  "margin_pct": 0.41, "avg_rating": 4.2, "returns": 56},
+    {"sku": "SKU-010", "name": "Планшет Slim 11",                "category": "Планшеты",          "units_sold": 1050, "revenue": 26250000.0, "avg_price": 25000.0, "margin_pct": 0.24, "avg_rating": 4.0, "returns": 42},
+    {"sku": "SKU-011", "name": "Планшет Pro 12",                 "category": "Планшеты",          "units_sold": 620,  "revenue": 24800000.0, "avg_price": 40000.0, "margin_pct": 0.22, "avg_rating": 4.5, "returns": 12},
+    {"sku": "SKU-012", "name": "Планшет Kids 8",                 "category": "Планшеты",          "units_sold": 1840, "revenue": 9200000.0,  "avg_price": 5000.0,  "margin_pct": 0.38, "avg_rating": 3.8, "returns": 95},
+    {"sku": "SKU-013", "name": "Зарядная станция 120W",          "category": "Аксессуары",        "units_sold": 9800, "revenue": 9800000.0,  "avg_price": 1000.0,  "margin_pct": 0.55, "avg_rating": 4.8, "returns": 49},
+    {"sku": "SKU-014", "name": "Кабель USB-C Premium 2м",        "category": "Аксессуары",        "units_sold": 14200,"revenue": 7100000.0,  "avg_price": 500.0,   "margin_pct": 0.62, "avg_rating": 4.6, "returns": 284},
+    {"sku": "SKU-015", "name": "Чехол для ноутбука 15",          "category": "Аксессуары",        "units_sold": 3900, "revenue": 3900000.0,  "avg_price": 1000.0,  "margin_pct": 0.58, "avg_rating": 4.3, "returns": 39},
+    {"sku": "SKU-016", "name": "Монитор 27\" 4K",               "category": "Мониторы",          "units_sold": 480,  "revenue": 24000000.0, "avg_price": 50000.0, "margin_pct": 0.18, "avg_rating": 4.7, "returns": 8},
+    {"sku": "SKU-017", "name": "Монитор 24\" FHD",              "category": "Мониторы",          "units_sold": 870,  "revenue": 26100000.0, "avg_price": 30000.0, "margin_pct": 0.20, "avg_rating": 4.4, "returns": 14},
+    {"sku": "SKU-018", "name": "Игровой монитор 27\" 165Hz",    "category": "Мониторы",          "units_sold": 310,  "revenue": 21700000.0, "avg_price": 70000.0, "margin_pct": 0.16, "avg_rating": 4.8, "returns": 4},
+    {"sku": "SKU-019", "name": "Клавиатура механическая Pro",   "category": "Периферия",         "units_sold": 2400, "revenue": 7200000.0,  "avg_price": 3000.0,  "margin_pct": 0.44, "avg_rating": 4.7, "returns": 24},
+    {"sku": "SKU-020", "name": "Мышь беспроводная Ergo",        "category": "Периферия",         "units_sold": 5100, "revenue": 7650000.0,  "avg_price": 1500.0,  "margin_pct": 0.48, "avg_rating": 4.5, "returns": 51},
+    {"sku": "SKU-021", "name": "Веб-камера HD 1080p",           "category": "Периферия",         "units_sold": 3200, "revenue": 6400000.0,  "avg_price": 2000.0,  "margin_pct": 0.42, "avg_rating": 4.2, "returns": 64},
+    {"sku": "SKU-022", "name": "Планшет Kids 8 (уценка)",       "category": "Планшеты",          "units_sold": 290,  "revenue": 1015000.0,  "avg_price": 3500.0,  "margin_pct": 0.05, "avg_rating": 3.5, "returns": 48}
+  ],
+  "categories": [
+    {"category": "Ноутбуки",           "revenue": 121100000.0, "units": 2750, "margin_pct": 0.19, "share_pct": 0.388},
+    {"category": "Аудио",             "revenue": 61800000.0,  "units": 15800,"margin_pct": 0.44, "share_pct": 0.198},
+    {"category": "Носимые устройства","revenue": 48500000.0,  "units": 9700, "margin_pct": 0.48, "share_pct": 0.155},
+    {"category": "Мониторы",          "revenue": 71800000.0,  "units": 1660, "margin_pct": 0.18, "share_pct": 0.230},
+    {"category": "Планшеты",          "revenue": 61265000.0,  "units": 3800, "margin_pct": 0.26, "share_pct": 0.196},
+    {"category": "Аксессуары",        "revenue": 20800000.0,  "units": 27900,"margin_pct": 0.59, "share_pct": 0.067},
+    {"category": "Периферия",         "revenue": 21250000.0,  "units": 10700,"margin_pct": 0.45, "share_pct": 0.068}
+  ],
+  "regions": [
+    {"region": "Москва и МО",       "revenue": 109368192.5, "orders": 6560, "avg_check": 16672.0, "share_pct": 0.350, "yoy_growth_pct": 0.142},
+    {"region": "Санкт-Петербург",   "revenue": 56246499.0,  "orders": 3375, "avg_check": 16666.4, "share_pct": 0.180, "yoy_growth_pct": 0.118},
+    {"region": "Урал и Западная Сибирь", "revenue": 46872082.5, "orders": 2811, "avg_check": 16675.9, "share_pct": 0.150, "yoy_growth_pct": 0.195},
+    {"region": "Поволжье",          "revenue": 37497666.0,  "orders": 2249, "avg_check": 16672.2, "share_pct": 0.120, "yoy_growth_pct": 0.087},
+    {"region": "Юг России",         "revenue": 28123249.5,  "orders": 1687, "avg_check": 16669.7, "share_pct": 0.090, "yoy_growth_pct": 0.073},
+    {"region": "Остальные регионы", "revenue": 34372860.5,  "orders": 2060, "avg_check": 16685.9, "share_pct": 0.110, "yoy_growth_pct": 0.201}
+  ],
+  "channels": [
+    {"channel": "Интернет-магазин",  "revenue": 187488330.0, "orders": 11245, "share_pct": 0.600, "avg_check": 16672.0},
+    {"channel": "Розничные магазины","revenue": 62496110.0,  "orders": 3748,  "share_pct": 0.200, "avg_check": 16674.3},
+    {"channel": "Маркетплейс Ozon",  "revenue": 37497666.0,  "orders": 2249,  "share_pct": 0.120, "avg_check": 16671.3},
+    {"channel": "Партнёрская сеть",  "revenue": 18748833.0,  "orders": 1125,  "share_pct": 0.060, "avg_check": 16665.6},
+    {"channel": "B2B прямые продажи","revenue": 6249611.0,   "orders": 375,   "share_pct": 0.020, "avg_check": 16665.6}
+  ],
+  "sales_funnel": {
+    "leads": 58420,
+    "qualified_leads": 24540,
+    "proposals_sent": 12270,
+    "negotiations": 6135,
+    "closed_won": 18742,
+    "closed_lost": 39678,
+    "conversion_lead_to_deal_pct": 0.321,
+    "avg_deal_cycle_days": 4.2
+  },
+  "sales_reps": [
+    {"id": "REP-01", "name": "Иванова А.С.",    "team": "Розница",    "revenue": 28420000.0, "deals": 1710, "avg_check": 16620.5, "plan_pct": 1.14, "satisfaction_score": 4.8},
+    {"id": "REP-02", "name": "Петров М.В.",     "team": "Розница",    "revenue": 25180000.0, "deals": 1508, "avg_check": 16697.6, "plan_pct": 1.05, "satisfaction_score": 4.6},
+    {"id": "REP-03", "name": "Сидорова К.П.",   "team": "B2B",        "revenue": 31240000.0, "deals": 180,  "avg_check": 173555.6,"plan_pct": 1.08, "satisfaction_score": 4.7},
+    {"id": "REP-04", "name": "Козлов Д.Н.",     "team": "B2B",        "revenue": 22180000.0, "deals": 134,  "avg_check": 165522.4,"plan_pct": 0.88, "satisfaction_score": 3.9},
+    {"id": "REP-05", "name": "Николаева Е.А.",  "team": "Маркетплейс","revenue": 18940000.0, "deals": 1136, "avg_check": 16673.2, "plan_pct": 1.02, "satisfaction_score": 4.4},
+    {"id": "REP-06", "name": "Федоров С.И.",    "team": "Розница",    "revenue": 19760000.0, "deals": 1185, "avg_check": 16675.1, "plan_pct": 0.92, "satisfaction_score": 4.1},
+    {"id": "REP-07", "name": "Попова О.В.",     "team": "Розница",    "revenue": 21300000.0, "deals": 1278, "avg_check": 16666.7, "plan_pct": 1.00, "satisfaction_score": 4.5},
+    {"id": "REP-08", "name": "Лебедев А.К.",    "team": "B2B",        "revenue": 16800000.0, "deals": 102,  "avg_check": 164706.0,"plan_pct": 0.79, "satisfaction_score": 3.6},
+    {"id": "REP-09", "name": "Смирнова Т.Г.",   "team": "Маркетплейс","revenue": 17640000.0, "deals": 1058, "avg_check": 16672.0, "plan_pct": 0.98, "satisfaction_score": 4.3},
+    {"id": "REP-10", "name": "Орлов П.Е.",      "team": "Розница",    "revenue": 14280000.0, "deals": 857,  "avg_check": 16662.8, "plan_pct": 0.74, "satisfaction_score": 3.4},
+    {"id": "REP-11", "name": "Кузнецова В.С.",  "team": "B2B",        "revenue": 25900000.0, "deals": 158,  "avg_check": 163924.1,"plan_pct": 1.06, "satisfaction_score": 4.6},
+    {"id": "REP-12", "name": "Морозов И.Р.",    "team": "Маркетплейс","revenue": 10840000.0, "deals": 650,  "avg_check": 16676.9, "plan_pct": 0.68, "satisfaction_score": 3.2}
+  ],
+  "anomaly_flags": {
+    "SKU-012": {"reason": "Высокий процент возвратов (5.2%) при низком рейтинге (3.8)", "value": 3.8, "threshold": 4.0, "severity": "medium"},
+    "SKU-022": {"reason": "Уценённый товар с отрицательной динамикой рейтинга (3.5) и минимальной маржой (5%)", "value": 3.5, "threshold": 4.0, "severity": "high"},
+    "REP-08":  {"reason": "Выполнение плана продаж ниже 80%", "value": 0.79, "threshold": 0.85, "severity": "medium"},
+    "REP-10":  {"reason": "Выполнение плана продаж 74% — самый низкий результат в команде", "value": 0.74, "threshold": 0.85, "severity": "high"},
+    "REP-12":  {"reason": "Выполнение плана продаж 68% при низком индексе удовлетворённости клиентов", "value": 0.68, "threshold": 0.85, "severity": "high"}
+  }
+}

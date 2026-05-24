@@ -1,0 +1,152 @@
+{
+  "meta": {
+    "company": "ООО «ТехСтрой Решения»",
+    "inn": "7704567890",
+    "report_date": "2026-05-01",
+    "period": "2025-05-01 / 2026-04-30",
+    "prepared_by": "Отдел HR-аналитики",
+    "export_source": "1С:Зарплата и управление персоналом 3.1"
+  },
+  "headcount_summary": {
+    "total": 1243,
+    "full_time": 1058,
+    "part_time": 124,
+    "contractors": 61,
+    "yoy_change_pct": 8.7,
+    "yoy_change_abs": 99
+  },
+  "headcount_history": [
+    {"month": "2025-05", "total": 1144, "full_time": 975,  "part_time": 118, "contractors": 51},
+    {"month": "2025-06", "total": 1157, "full_time": 984,  "part_time": 121, "contractors": 52},
+    {"month": "2025-07", "total": 1163, "full_time": 990,  "part_time": 120, "contractors": 53},
+    {"month": "2025-08", "total": 1172, "full_time": 998,  "part_time": 119, "contractors": 55},
+    {"month": "2025-09", "total": 1188, "full_time": 1010, "part_time": 121, "contractors": 57},
+    {"month": "2025-10", "total": 1197, "full_time": 1018, "part_time": 122, "contractors": 57},
+    {"month": "2025-11", "total": 1208, "full_time": 1027, "part_time": 122, "contractors": 59},
+    {"month": "2025-12", "total": 1213, "full_time": 1031, "part_time": 123, "contractors": 59},
+    {"month": "2026-01", "total": 1219, "full_time": 1036, "part_time": 123, "contractors": 60},
+    {"month": "2026-02", "total": 1228, "full_time": 1043, "part_time": 124, "contractors": 61},
+    {"month": "2026-03", "total": 1235, "full_time": 1050, "part_time": 124, "contractors": 61},
+    {"month": "2026-04", "total": 1243, "full_time": 1058, "part_time": 124, "contractors": 61}
+  ],
+  "departments": [
+    {"id": "DEP-01", "name": "Разработка ПО",                   "headcount": 287, "avg_salary": 218000, "attrition_rate": 0.012, "engagement_score": 8.1, "open_vacancies": 14, "budget_utilization_pct": 0.97},
+    {"id": "DEP-02", "name": "Продажи",                         "headcount": 198, "avg_salary": 135000, "attrition_rate": 0.038, "engagement_score": 6.2, "open_vacancies": 22, "budget_utilization_pct": 1.04},
+    {"id": "DEP-03", "name": "Маркетинг",                       "headcount": 94,  "avg_salary": 128000, "attrition_rate": 0.024, "engagement_score": 7.4, "open_vacancies": 5,  "budget_utilization_pct": 1.01},
+    {"id": "DEP-04", "name": "Операции и логистика",            "headcount": 175, "avg_salary": 98000,  "attrition_rate": 0.009, "engagement_score": 7.6, "open_vacancies": 3,  "budget_utilization_pct": 0.99},
+    {"id": "DEP-05", "name": "Финансы и бухгалтерия",           "headcount": 68,  "avg_salary": 152000, "attrition_rate": 0.007, "engagement_score": 7.9, "open_vacancies": 2,  "budget_utilization_pct": 0.96},
+    {"id": "DEP-06", "name": "HR и администрация",              "headcount": 72,  "avg_salary": 110000, "attrition_rate": 0.014, "engagement_score": 8.3, "open_vacancies": 4,  "budget_utilization_pct": 0.98},
+    {"id": "DEP-07", "name": "Юридический отдел",               "headcount": 35,  "avg_salary": 195000, "attrition_rate": 0.000, "engagement_score": 8.5, "open_vacancies": 1,  "budget_utilization_pct": 0.95},
+    {"id": "DEP-08", "name": "Поддержка клиентов",              "headcount": 112, "avg_salary": 82000,  "attrition_rate": 0.051, "engagement_score": 5.7, "open_vacancies": 18, "budget_utilization_pct": 1.08},
+    {"id": "DEP-09", "name": "Аналитика и BI",                  "headcount": 48,  "avg_salary": 195000, "attrition_rate": 0.010, "engagement_score": 8.2, "open_vacancies": 6,  "budget_utilization_pct": 0.99},
+    {"id": "DEP-10", "name": "DevOps и инфраструктура",         "headcount": 43,  "avg_salary": 230000, "attrition_rate": 0.008, "engagement_score": 8.0, "open_vacancies": 5,  "budget_utilization_pct": 0.98},
+    {"id": "DEP-11", "name": "Информационная безопасность",     "headcount": 28,  "avg_salary": 225000, "attrition_rate": 0.005, "engagement_score": 7.8, "open_vacancies": 4,  "budget_utilization_pct": 0.97},
+    {"id": "DEP-12", "name": "Закупки",                         "headcount": 41,  "avg_salary": 105000, "attrition_rate": 0.020, "engagement_score": 7.2, "open_vacancies": 2,  "budget_utilization_pct": 0.99},
+    {"id": "DEP-13", "name": "Управление продуктом",            "headcount": 55,  "avg_salary": 210000, "attrition_rate": 0.011, "engagement_score": 8.4, "open_vacancies": 7,  "budget_utilization_pct": 1.00},
+    {"id": "DEP-14", "name": "Контроль качества",               "headcount": 42,  "avg_salary": 145000, "attrition_rate": 0.016, "engagement_score": 7.5, "open_vacancies": 3,  "budget_utilization_pct": 0.98},
+    {"id": "DEP-15", "name": "Корпоративные продажи",           "headcount": 145, "avg_salary": 148000, "attrition_rate": 0.029, "engagement_score": 6.8, "open_vacancies": 11, "budget_utilization_pct": 1.03}
+  ],
+  "hiring": {
+    "ytd_summary": {
+      "new_positions": 156,
+      "sourced_candidates": 4820,
+      "screened": 1240,
+      "technical_interviews": 520,
+      "final_interviews": 210,
+      "offers_sent": 168,
+      "offers_accepted": 132,
+      "offer_acceptance_rate": 0.786,
+      "avg_time_to_hire_days": 34.2,
+      "cost_per_hire_rub": 138500,
+      "conversion_pct": 0.106
+    },
+    "monthly_hired": [
+      {"month": "2026-01", "hired": 18, "offers_sent": 22, "rejected_offers": 5, "avg_time_days": 32.1},
+      {"month": "2026-02", "hired": 21, "offers_sent": 27, "rejected_offers": 6, "avg_time_days": 33.8},
+      {"month": "2026-03", "hired": 28, "offers_sent": 35, "rejected_offers": 7, "avg_time_days": 35.4},
+      {"month": "2026-04", "hired": 24, "offers_sent": 31, "rejected_offers": 7, "avg_time_days": 36.0}
+    ],
+    "sources": [
+      {"channel": "hh.ru",                 "candidates": 2140, "hired": 58, "cost_per_hire_rub": 92000},
+      {"channel": "Реферальная программа", "candidates": 480,  "hired": 42, "cost_per_hire_rub": 45000},
+      {"channel": "LinkedIn",              "candidates": 890,  "hired": 15, "cost_per_hire_rub": 195000},
+      {"channel": "Прямой поиск",          "candidates": 210,  "hired": 9,  "cost_per_hire_rub": 320000},
+      {"channel": "Карьерный сайт",        "candidates": 760,  "hired": 5,  "cost_per_hire_rub": 68000},
+      {"channel": "ВУЗы и стажировки",     "candidates": 340,  "hired": 3,  "cost_per_hire_rub": 28000}
+    ]
+  },
+  "attrition": {
+    "ytd_total": 87,
+    "voluntary": 71,
+    "involuntary": 16,
+    "total_attrition_rate": 0.070,
+    "regrettable_rate": 0.031,
+    "monthly": [
+      {"month": "2026-01", "exits": 18, "voluntary": 15, "involuntary": 3},
+      {"month": "2026-02", "exits": 21, "voluntary": 17, "involuntary": 4},
+      {"month": "2026-03", "exits": 24, "voluntary": 20, "involuntary": 4},
+      {"month": "2026-04", "exits": 24, "voluntary": 19, "involuntary": 5}
+    ],
+    "exit_reasons": [
+      {"reason": "Более высокая зарплата у конкурентов",  "count": 28, "pct": 0.394},
+      {"reason": "Ограниченный карьерный рост",           "count": 17, "pct": 0.239},
+      {"reason": "Переезд или личные обстоятельства",     "count": 10, "pct": 0.141},
+      {"reason": "Конфликт с руководством",               "count": 8,  "pct": 0.113},
+      {"reason": "Чрезмерная рабочая нагрузка",           "count": 5,  "pct": 0.070},
+      {"reason": "Прочие причины",                        "count": 3,  "pct": 0.042}
+    ]
+  },
+  "salary_bands": [
+    {"level": "Стажёр",               "min_rub": 55000,  "mid_rub": 65000,  "max_rub": 80000,  "headcount": 48,  "below_band_pct": 0.021, "above_band_pct": 0.000},
+    {"level": "Младший специалист",   "min_rub": 80000,  "mid_rub": 100000, "max_rub": 130000, "headcount": 215, "below_band_pct": 0.028, "above_band_pct": 0.009},
+    {"level": "Специалист",           "min_rub": 130000, "mid_rub": 165000, "max_rub": 210000, "headcount": 482, "below_band_pct": 0.014, "above_band_pct": 0.019},
+    {"level": "Старший специалист",   "min_rub": 210000, "mid_rub": 250000, "max_rub": 310000, "headcount": 318, "below_band_pct": 0.006, "above_band_pct": 0.034},
+    {"level": "Ведущий / Руководитель","min_rub": 310000, "mid_rub": 380000, "max_rub": 480000, "headcount": 180, "below_band_pct": 0.000, "above_band_pct": 0.056}
+  ],
+  "performance_review": {
+    "period": "2025 год",
+    "participation_rate": 0.94,
+    "distribution": [
+      {"rating": "Превышает ожидания",       "count": 149, "pct": 0.127},
+      {"rating": "Соответствует ожиданиям",  "count": 783, "pct": 0.668},
+      {"rating": "Требует улучшения",        "count": 177, "pct": 0.151},
+      {"rating": "Не соответствует",         "count": 64,  "pct": 0.055}
+    ],
+    "avg_score_by_department": [
+      {"department": "Разработка ПО",       "avg_score": 3.72},
+      {"department": "Продажи",             "avg_score": 3.28},
+      {"department": "Маркетинг",           "avg_score": 3.54},
+      {"department": "Поддержка клиентов",  "avg_score": 3.11},
+      {"department": "Управление продуктом","avg_score": 3.89}
+    ]
+  },
+  "engagement": {
+    "survey_date": "2026-03-15",
+    "overall_score": 7.1,
+    "participation_rate": 0.84,
+    "eNPS": 24,
+    "dimensions": [
+      {"dimension": "Удовлетворённость работой",  "score": 7.4},
+      {"dimension": "Отношения с руководством",   "score": 7.8},
+      {"dimension": "Карьерные перспективы",       "score": 5.9},
+      {"dimension": "Рабочая нагрузка",           "score": 6.2},
+      {"dimension": "Компенсация и льготы",        "score": 6.8},
+      {"dimension": "Корпоративная культура",      "score": 7.6},
+      {"dimension": "Инструменты и ресурсы",      "score": 7.3}
+    ],
+    "trending_concerns": ["Ограниченный карьерный рост", "Перегрузка на отдельных проектах", "Политика удалённой работы"]
+  },
+  "payroll": {
+    "total_monthly_rub": 191800000,
+    "avg_salary_rub": 154300,
+    "median_salary_rub": 138000,
+    "salary_band_compliance_pct": 0.912,
+    "benefits_cost_monthly_rub": 28700000,
+    "total_compensation_monthly_rub": 220500000
+  },
+  "anomaly_flags": {
+    "DEP-02": {"reason": "Текучесть кадров выше порога 3.5%", "value": 0.038, "threshold": 0.035, "severity": "medium"},
+    "DEP-08": {"reason": "Критически высокая текучесть (5.1%) и низкая вовлечённость (5.7)", "value": 0.051, "threshold": 0.035, "severity": "high"},
+    "DEP-15": {"reason": "Перерасход бюджета ФОТ на 3%", "value": 1.03, "threshold": 1.00, "severity": "low"}
+  }
+}
