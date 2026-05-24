@@ -3,8 +3,10 @@ from __future__ import annotations
 import json
 from typing import NamedTuple, Type
 
-import ollama
 from pydantic import BaseModel, ValidationError
+
+from llm_client import LLMMode, chat as llm_chat
+from log_collector import LogCollector
 
 from schemas import (
     AnomalyBlockStructure,
@@ -206,7 +208,7 @@ _KPI_GRID_PROMPT = """\
 1. Ответ содержит РОВНО 4 поля: title, metric_keys, labels, insight.
 2. НЕ добавляй поля incident, anomaly_flags, value, threshold или любые другие.
 3. НЕ возвращай исходные данные. Ответ — только конфигурация блока.
-4. metric_keys — список из 2–6 dot-notation путей, каждый ОБЯЗАН вести к ОДНОМУ числу (не массиву).
+4. metric_keys — список из 2–10 dot-notation путей, каждый ОБЯЗАН вести к ОДНОМУ числу (не массиву).
    Правильно: "overview.total_requests", "pl_summary.revenue", "headcount_summary.total".
    НЕПРАВИЛЬНО: "new hires", "attrition rate", "headcount" (это не ключи JSON).
 5. labels и metric_keys ОБЯЗАНЫ иметь одинаковую длину.
@@ -283,12 +285,19 @@ def _collect_numeric_values(data: object, _depth: int = 0) -> list[float]:
 # Основная функция
 # ---------------------------------------------------------------------------
 
-def run_generator(raw_data: dict, instruction: BlockInstruction) -> BaseModel:
+def run_generator(
+    raw_data: dict,
+    instruction: BlockInstruction,
+    mode: LLMMode = "ollama",
+    logger: LogCollector | None = None,
+) -> BaseModel:
     """Запускает Агент-Генератор для одного блока отчёта.
 
     Args:
         raw_data: Полный исходный JSON-словарь с данными.
         instruction: Инструкция от Архитектора (тип блока + задача).
+        mode: Режим LLM — "ollama" (локальная) или "deepseek" (API).
+        logger: Коллектор логов (необязательный).
 
     Returns:
         Заполненный Pydantic-объект соответствующей схемы.
@@ -298,6 +307,7 @@ def run_generator(raw_data: dict, instruction: BlockInstruction) -> BaseModel:
         KeyError: Если instruction.block_type не зарегистрирован в диспетчере.
     """
     entry = BLOCK_DISPATCHER[instruction.block_type]
+    src = f"Генератор[{instruction.block_type}]"
 
     user_message = (
         f"Задача: {instruction.generation_task}\n\n"
@@ -312,23 +322,31 @@ def run_generator(raw_data: dict, instruction: BlockInstruction) -> BaseModel:
             f"\n{valid_numbers}"
         )
 
-    response = ollama.chat(
-        model="llama3:8b",
+    raw_json: str = llm_chat(
         messages=[
             {"role": "system", "content": entry.system_prompt},
             {"role": "user",   "content": user_message},
         ],
-        format="json",
+        mode=mode,
+        force_json=True,
+        logger=logger,
+        source=src,
     )
-
-    raw_json: str = response["message"]["content"]
 
     try:
         block = entry.schema.model_validate_json(raw_json)
     except (ValidationError, ValueError) as exc:
+        if logger:
+            logger.error(
+                src,
+                f"Ошибка валидации ответа: {exc}",
+            )
         raise GeneratorValidationError(
             f"Генератор вернул невалидный блок типа '{instruction.block_type}': {exc}\n"
             f"Сырой ответ модели: {raw_json}"
         ) from exc
+
+    if logger:
+        logger.success(src, f"Блок сформирован успешно")
 
     return block

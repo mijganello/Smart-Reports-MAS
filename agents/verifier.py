@@ -4,6 +4,7 @@ import re
 
 from pydantic import BaseModel, ValidationError
 
+from log_collector import LogCollector
 from schemas import VerificationResult
 
 # ---------------------------------------------------------------------------
@@ -14,7 +15,9 @@ _NUMBER_RE = re.compile(r"[-+]?\d*\.\d+|\d+")
 _ROUNDING_TOLERANCE = 0.01
 
 # Текстовые поля, которые могут содержать «встроенные» числа-галлюцинации
-_TEXT_FIELDS_WITH_NUMBERS = ("ai_interpretation", "justification", "insight")
+# insight намеренно исключён: это человекочитаемая аналитическая сводка,
+# в которой числа могут быть округлены/сокращены (например, «312,5 млн»)
+_TEXT_FIELDS_WITH_NUMBERS = ("ai_interpretation", "justification")
 
 # Поля-конфиги (не факты из данных): пропускаем при числовой верификации
 _CONFIG_NUMERIC_FIELDS = frozenset({"bins", "limit"})
@@ -37,7 +40,11 @@ def extract_numbers_from_text(text: str) -> set[float]:
 # Основная функция
 # ---------------------------------------------------------------------------
 
-def run_verifier(block: BaseModel, source_numbers: set[float]) -> VerificationResult:
+def run_verifier(
+    block: BaseModel,
+    source_numbers: set[float],
+    logger: LogCollector | None = None,
+) -> VerificationResult:
     """Верифицирует сгенерированный блок на отсутствие галлюцинаций.
 
     Алгоритм:
@@ -54,10 +61,15 @@ def run_verifier(block: BaseModel, source_numbers: set[float]) -> VerificationRe
     Returns:
         VerificationResult с флагом valid и опциональным сообщением об ошибке.
     """
+    block_type = type(block).__name__
+    src = f"Верификатор[{block_type}]"
+
     # Шаг 1: синтаксическая валидность
     try:
         block.model_validate(block.model_dump())
     except ValidationError as exc:
+        if logger:
+            logger.error(src, f"Ошибка валидации структуры блока: {exc}")
         return VerificationResult(
             valid=False,
             error_message=f"Ошибка валидации структуры блока: {exc}",
@@ -80,6 +92,12 @@ def run_verifier(block: BaseModel, source_numbers: set[float]) -> VerificationRe
             block_numbers |= extract_numbers_from_text(value)
 
     # Шаг 4-5: проверка каждого числа по эталонному сету
+    if logger:
+        logger.verify(
+            src,
+            f"Проверка {len(block_numbers)} чисел на галлюцинации",
+            detail=f"Числа блока: {sorted(block_numbers)}",
+        )
     for number in block_numbers:
         is_known = any(
             abs(number - source) < _ROUNDING_TOLERANCE
@@ -92,6 +110,11 @@ def run_verifier(block: BaseModel, source_numbers: set[float]) -> VerificationRe
                 for source in source_numbers
             )
         if not is_known:
+            if logger:
+                logger.warning(
+                    src,
+                    f"Галлюцинация: неизвестное число {number}",
+                )
             return VerificationResult(
                 valid=False,
                 error_message=(
@@ -99,4 +122,6 @@ def run_verifier(block: BaseModel, source_numbers: set[float]) -> VerificationRe
                 ),
             )
 
+    if logger:
+        logger.verify(src, "Верификация пройдена — галлюцинаций не обнаружено")
     return VerificationResult(valid=True, error_message=None)

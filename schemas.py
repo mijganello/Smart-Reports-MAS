@@ -98,8 +98,8 @@ class KpiGridBlockStructure(BaseModel):
     """Сетка KPI-карточек: несколько метрик из разных ключей."""
 
     title: str
-    metric_keys: list[str] = Field(..., min_length=2, max_length=6)
-    labels: list[str] = Field(..., min_length=2, max_length=6)
+    metric_keys: list[str] = Field(..., min_length=2, max_length=10)
+    labels: list[str] = Field(..., min_length=2, max_length=10)
     insight: str = Field(..., max_length=300)
 
 
